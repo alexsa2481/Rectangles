@@ -119,7 +119,106 @@ public class ProgramTests
             Console.SetOut(originalOutput);
         }
     }
+
+    [TestMethod]
+    public void Intersect4()
+    {
+        var originalInput = Console.In;
+        var originalOutput = Console.Out;
+
+        // left,right,top,bottom
+        using var input = new StringReader(
+            "0,15,5,20" + Environment.NewLine +
+            "10,20,0,10" + Environment.NewLine);
+
+        using var output = new StringWriter();
+
+        try
+        {
+            Console.SetIn(input);
+            Console.SetOut(output);
+
+            Program.Main([]);
+
+            var consoleOutput = output.ToString();
+
+            StringAssert.Contains(
+                consoleOutput,
+                "The rectangles intersect.");
+        }
+        finally
+        {
+            Console.SetIn(originalInput);
+            Console.SetOut(originalOutput);
+        }
+    }
     
+    [TestMethod]
+    public void Intersect5()
+    {
+        var originalInput = Console.In;
+        var originalOutput = Console.Out;
+
+        // left,right,top,bottom
+        using var input = new StringReader(
+            "0,10,0,10" + Environment.NewLine +
+            "5,15,5,15" + Environment.NewLine);
+
+        using var output = new StringWriter();
+
+        try
+        {
+            Console.SetIn(input);
+            Console.SetOut(output);
+
+            Program.Main([]);
+
+            var consoleOutput = output.ToString();
+
+            StringAssert.Contains(
+                consoleOutput,
+                "The rectangles intersect.");
+        }
+        finally
+        {
+            Console.SetIn(originalInput);
+            Console.SetOut(originalOutput);
+        }
+    }
+
+    [TestMethod]
+    public void Intersect6()
+    {
+        var originalInput = Console.In;
+        var originalOutput = Console.Out;
+
+        // left,right,top,bottom
+        using var input = new StringReader(
+            "0,10,5,15" + Environment.NewLine +
+            "5,20,0,20" + Environment.NewLine);
+
+        using var output = new StringWriter();
+
+        try
+        {
+            Console.SetIn(input);
+            Console.SetOut(output);
+
+            Program.Main([]);
+
+            var consoleOutput = output.ToString();
+
+            StringAssert.Contains(
+                consoleOutput,
+                "The rectangles intersect.");
+        }
+        finally
+        {
+            Console.SetIn(originalInput);
+            Console.SetOut(originalOutput);
+        }
+    }
+
     [TestMethod]
     public void Intersect7()
     {
@@ -153,6 +252,104 @@ public class ProgramTests
         }
     }
 
+    [TestMethod]
+    public void Intersect8()
+    {
+        var originalInput = Console.In;
+        var originalOutput = Console.Out;
+
+        // left,right,top,bottom
+        using var input = new StringReader(
+            "0,10,0,20" + Environment.NewLine +
+            "5,20,5,15" + Environment.NewLine);
+
+        using var output = new StringWriter();
+
+        try
+        {
+            Console.SetIn(input);
+            Console.SetOut(output);
+
+            Program.Main([]);
+
+            var consoleOutput = output.ToString();
+
+            StringAssert.Contains(
+                consoleOutput,
+                "The rectangles intersect.");
+        }
+        finally
+        {
+            Console.SetIn(originalInput);
+            Console.SetOut(originalOutput);
+        }
+    }
+
+    [TestMethod]
+    public void Intersect9()
+    {
+        var originalInput = Console.In;
+        var originalOutput = Console.Out;
+
+        // left,right,top,bottom
+        using var input = new StringReader(
+            "0,20,0,10" + Environment.NewLine +
+            "5,15,5,15" + Environment.NewLine);
+
+        using var output = new StringWriter();
+
+        try
+        {
+            Console.SetIn(input);
+            Console.SetOut(output);
+
+            Program.Main([]);
+
+            var consoleOutput = output.ToString();
+
+            StringAssert.Contains(
+                consoleOutput,
+                "The rectangles intersect.");
+        }
+        finally
+        {
+            Console.SetIn(originalInput);
+            Console.SetOut(originalOutput);
+        }
+    }
+
+    [TestMethod]
+    public void Intersect10()
+    {
+        var originalInput = Console.In;
+        var originalOutput = Console.Out;
+
+        // left,right,top,bottom
+        using var input = new StringReader(
+            "5,20,0,20" + Environment.NewLine +
+            "0,10,10,15" + Environment.NewLine);
+
+        using var output = new StringWriter();
+
+        try
+        {
+            Console.SetIn(input);
+            Console.SetOut(output);
+
+            Program.Main([]);
+
+            var consoleOutput = output.ToString();
+
+            StringAssert.Contains(
+                consoleOutput,
+                "The rectangles intersect.");
+        }
+        finally
+        {
+            Console.SetIn(originalInput);
+            Console.SetOut(originalOutput);
+        }
+    }
     [TestMethod]
     public void Contain1()
     {
@@ -408,7 +605,7 @@ public class ProgramTests
 
             StringAssert.Contains(
                 consoleOutput,
-                "The first rectangle is not valid.");
+                "Rectangle A is not valid.");
         }
         finally
         {
@@ -441,7 +638,7 @@ public class ProgramTests
 
             StringAssert.Contains(
                 consoleOutput,
-                "The second rectangle is not valid.");
+                "Rectangle B is not valid.");
         }
         finally
         {
@@ -474,7 +671,7 @@ public class ProgramTests
 
             StringAssert.Contains(
                 consoleOutput,
-                "The first rectangle is not valid.");
+                "Rectangle A is not valid.");
         }
         finally
         {
@@ -507,7 +704,7 @@ public class ProgramTests
 
             StringAssert.Contains(
                 consoleOutput,
-                "The first rectangle is not valid.");
+                "Rectangle A is not valid.");
         }
         finally
         {
@@ -540,7 +737,7 @@ public class ProgramTests
 
             StringAssert.Contains(
                 consoleOutput,
-                "The first rectangle is not valid.");
+                "Rectangle A is not valid.");
         }
         finally
         {
@@ -573,7 +770,7 @@ public class ProgramTests
 
             StringAssert.Contains(
                 consoleOutput,
-                "The first rectangle is not valid.");
+                "Rectangle A is not valid.");
         }
         finally
         {

@@ -41,6 +41,12 @@ namespace Rectangles
                 bottom = rectangle1Coords[3]
             };
 
+            if (!Rec1.IsValidRectangle())
+            {
+                Console.WriteLine("Rectangle A is not valid.");
+                return;
+            }
+
             Console.WriteLine("Enter the coordinates of the rectangle B (left,right,top,bottom): ");
             string? rectangle2Str = Console.ReadLine();
             int[] rectangle2Coords = Array.ConvertAll(rectangle2Str?.Split(',') ?? Array.Empty<string>(), int.Parse);
@@ -58,15 +64,9 @@ namespace Rectangles
                 bottom = rectangle2Coords[3]
             };
 
-            if (!Rec1.IsValidRectangle())
-            {
-                Console.WriteLine("The first rectangle is not valid.");
-                return;
-            }
-
             if (!Rec2.IsValidRectangle())
             {
-                Console.WriteLine("The second rectangle is not valid.");
+                Console.WriteLine("Rectangle B is not valid.");
                 return;
             }
             
